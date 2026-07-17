@@ -1,0 +1,2 @@
+# Privacy-Preserved-Federated-Learning-Framework-for-Enhanced-Heart-Attack-Detection-
+This project focuses on building a privacy-preserving federated learning framework for heart attack detection. Instead of sharing patient data, models are trained locally and aggregated centrally. The project helped me understand federated learning, medical data privacy, and applying deep learning models using PyTorch Framework.
